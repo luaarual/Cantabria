@@ -8,3 +8,11 @@ button:disabled{opacity:.5;cursor:default}#logout,#importLocal{margin:4px}#syncS
     background:#dce8f4;
     color:#47688b;
 }
+#gateLogout, #logout, header button {
+    font-size:12px;
+    padding:6px 10px;
+    border-radius:8px;
+    background:#f6f8fb;
+    color:#47688b;
+    margin-top:10px;
+}
